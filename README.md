@@ -67,7 +67,7 @@ I own the whole stack: system design, backend services, mobile and web apps, dat
   </tr>
   <tr>
     <td align="right"><b>Tools &amp; design</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,ps,canva&perline=15" height="36" alt="Tools and design" /></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,ps&perline=15" height="36" alt="Tools and design" /></td>
   </tr>
 </table>
 
