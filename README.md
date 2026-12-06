@@ -28,18 +28,48 @@ I own the whole stack: system design, backend services, mobile and web apps, dat
 
 ### Core stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,dart,flutter&perline=10" alt="Languages and frameworks" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=kafka,postgres,redis,mongodb,elasticsearch,docker,kubernetes,terraform,aws,gcp&perline=10" alt="Data and infrastructure" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,grafana,prometheus,githubactions,linux&perline=10" alt="ML, observability and tooling" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,angular,jquery,ps,figma,canva&perline=10" alt="Web and design" />
-</p>
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,ts,js,dart,php,c,html&perline=15" height="36" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,fastapi,laravel,hibernate,graphql,maven,gradle,npm&perline=15" height="36" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Web &amp; mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,angular,rxjs,jquery,tailwind,flutter&perline=15" height="36" alt="Web and mobile" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Data &amp; messaging</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,elasticsearch,kafka,rabbitmq&perline=15" height="36" alt="Data and messaging" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,azure,firebase,cloudflare,nginx&perline=15" height="36" alt="Cloud" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,githubactions,linux,bash&perline=15" height="36" alt="DevOps" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI &amp; vision</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=15" height="36" alt="AI and vision" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Observability</b></td>
+    <td><img src="https://skillicons.dev/icons?i=grafana,prometheus,sentry&perline=15" height="36" alt="Observability" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Testing</b></td>
+    <td><img src="https://skillicons.dev/icons?i=jest,vitest,selenium&perline=15" height="36" alt="Testing" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools &amp; design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,ps,canva&perline=15" height="36" alt="Tools and design" /></td>
+  </tr>
+</table>
 
 <div align="center">
 
