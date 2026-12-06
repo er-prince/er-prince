@@ -24,7 +24,7 @@ Building AI products that do real work, from car retail in the UK to sustainabil
 
 ### How I work
 
-I own the whole stack: system design, backend services, mobile and web apps, data and ML, cloud and production operations.
+I take products from a blank page to production and keep them running: system architecture, distributed backend services, mobile and web apps, data and machine learning, and the cloud they live on.
 
 ### Core stack
 
