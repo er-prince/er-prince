@@ -58,8 +58,8 @@ I take products from a blank page to production and keep them running: system ar
     <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=15" height="36" alt="AI and vision" /></td>
   </tr>
   <tr>
-    <td align="right"><b>Cyber security</b></td>
-    <td><img src="assets/security-1.svg" height="36" alt="Cyber security" /><br /><img src="assets/security-2.svg" height="36" alt="Cyber security" /></td>
+    <td align="right"><b>Security</b></td>
+    <td><img src="assets/security-1.svg" height="36" alt="Security" /><br /><img src="assets/security-2.svg" height="36" alt="Security" /></td>
   </tr>
   <tr>
     <td align="right"><b>Observability</b></td>
