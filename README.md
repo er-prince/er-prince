@@ -26,7 +26,7 @@ Building AI products that do real work, from car retail in the UK to sustainabil
 
 I take products from a blank page to production and keep them running: system architecture, distributed backend services, mobile and web apps, data and machine learning, the cloud they live on, and the security that keeps them safe: application and infrastructure hardening, penetration testing, code scanning and secure identity.
 
-### Core stack
+### My stack
 
 <table align="center">
   <tr>
