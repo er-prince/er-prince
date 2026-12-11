@@ -31,7 +31,7 @@ I take products from a blank page to production and keep them running: system ar
 <table align="center">
   <tr>
     <td align="right"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,python,ts,js,dart,php,c,html&perline=15" height="36" alt="Languages" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,python,ts,js,dart,php,c,cpp,html&perline=15" height="36" alt="Languages" /></td>
   </tr>
   <tr>
     <td align="right"><b>Backend</b></td>
